@@ -26,7 +26,6 @@ Here's a list of games that works with [Card Game Simulator](https://www.cardgam
 - [Palworld](https://cgs.games/dragogodev/palworld) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Palworld/cgs.json`)
 - [Pokemon](https://cgs.games/dragogodev/pokemon) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Pokemon/cgs.json`)
 - [Shadowverse](https://cgs.games/dragogodev/shadowverse) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Shadowverse/cgs.json`)
-- [Shadowverse Evolve](https://cgs.games/dragogodev/shadowverse_evolve) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Shadowverse%20Evolve/cgs.json`)
 - [Star Wars Unlimited](https://cgs.games/dragogodev/star_wars_unlimited) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Star%20Wars%20Unlimited/cgs.json`)
 - [Warpforge](https://cgs.games/dragogodev/warpforge) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Warpforge/cgs.json`)
 - [Yugioh](https://cgs.games/dragogodev/yugioh) (`https://raw.githubusercontent.com/dragogodev/cgs/master/Yugioh/cgs.json`)
@@ -52,3 +51,4 @@ Here's a list of games that works with [Card Game Simulator](https://www.cardgam
 
 ## Archived
 - Artifact (`https://raw.githubusercontent.com/dragogodev/cgs/master/Artifact/cgs.json`)
+- Shadowverse Evolve (`https://raw.githubusercontent.com/dragogodev/cgs/master/Shadowverse%20Evolve/cgs.json`)
