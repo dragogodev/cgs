@@ -1,8 +1,8 @@
 {
-  "allCardsUrl": "https://carddatabase-es.lightseekers.cards/lightseekers-cards/_search",
-  "allCardsUrlPostBodyContent": "\"size\":1000",
+  "allCardsUrl": "https://raw.githubusercontent.com/dragogodev/cgs/master/Lightseekers/cards.json",
   "autoUpdateUrl": "https://raw.githubusercontent.com/dragogodev/cgs/master/Lightseekers/cgs.json",
-  "bannerImageUrl": "https://www.lightseekers.cards/wp-content/themes/lightseekers/images/logo.png",
+  "bannerImageFileType": "jpg",
+  "bannerImageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/988430/header.jpg",
   "cardBackImageFileType": "jpg",
   "cardBackImageUrl": "https://cdn.shopify.com/s/files/1/0346/8908/9671/collections/LS-CardBack.jpg?v=1713364729",
   "cardDataIdentifier": "hits.hits",
@@ -365,6 +365,6 @@
   "gameStartHandCount": 4,
   "gameStartPointsCount": 30,
   "name": "Lightseekers",
-  "rulesUrl": "https://www.lightseekers.cards/game-play/rules.html",
+  "rulesUrl": "https://github.com/dragogodev/cgs/blob/master/Lightseekers/rules.md",
   "setCodeIdentifier": "number"
 }
